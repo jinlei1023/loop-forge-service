@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="wing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fffdf7"/>
+      <stop offset="100%" stop-color="#c9c2b4"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(400 300) rotate(-12)">
+    <path d="M-8 22C-70-12-156-34-268-20  -184-72-96-86-22-42z" fill="url(#wing)" opacity=".96"/>
+    <path d="M12 18C86-30 170-52 282-34 194-92 100-94 26-46z" fill="url(#wing)" opacity=".88"/>
+    <path d="M-4 24c42-4 80 6 112 28-34 24-78 28-118 8z" fill="#f5f0e6"/>
+    <path d="M96 34c28-14 56-42 74-78 10-20 32-24 46-10 12 12 8 32-6 48-24 30-58 54-96 66z" fill="#f5f0e6"/>
+    <path d="M214-58c10-12 24-16 34-10 8 6 8 18 0 26-10 10-24 12-34 6z" fill="#b23a2e"/>
+    <path d="M60 54 34 126M88 54 74 130" fill="none" stroke="#e6d8c3" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-268-20-330-34M282-34l62-22" fill="none" stroke="#e6d8c3" stroke-opacity=".6" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <path d="M72 456c112-32 214-28 306 8" fill="none" stroke="#f5f0e6" stroke-opacity=".28" stroke-width="3" stroke-linecap="round"/>
+</svg>

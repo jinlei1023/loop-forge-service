@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="sealRed" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c8493b"/>
+      <stop offset="100%" stop-color="#9e2f27"/>
+    </linearGradient>
+  </defs>
+  <rect x="58" y="58" width="284" height="284" rx="24" fill="url(#sealRed)"/>
+  <rect x="78" y="78" width="244" height="244" rx="14" fill="none" stroke="#f6e9d8" stroke-opacity=".85" stroke-width="6"/>
+  <text x="200" y="258" text-anchor="middle" font-family="STSong, Songti SC, Noto Serif SC, serif" font-size="172" fill="#f6e9d8">墨</text>
+  <path d="M104 122h34M262 278h34" stroke="#f6e9d8" stroke-opacity=".45" stroke-width="5" stroke-linecap="round"/>
+</svg>

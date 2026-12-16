@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="墨起山海 · 国风沉浸首页：水墨晕染、山峦浮现、云海流动与朱砂印章的沉浸式转场叙事。">
+  <meta name="theme-color" content="#1a1a18">
+  <title>墨起山海 · 国风沉浸首页</title>
+  <link rel="icon" href="assets/media/seal.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">墨</span>
+      <span class="brand-text">墨起山海</span>
+    </div>
+    <p class="header-note">一帧一境 · 国风沉浸</p>
+  </header>
+
+  <main id="main">
+    <!-- 首屏 Hero：文案可替换 -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero-halo" aria-hidden="true"></div>
+      <div class="hero-mountain" aria-hidden="true">
+        <img src="assets/media/mountains.svg" alt="" width="1200" height="600">
+      </div>
+      <div class="hero-content">
+        <p class="eyebrow hero-eyebrow">AI 国风转场 · 沉浸式叙事</p>
+        <!-- 全页唯一 h1 -->
+        <h1 id="hero-title">
+          <span class="title-line">墨起</span>
+          <span class="title-line title-line--accent">山海</span>
+        </h1>
+        <p class="hero-subtitle">以墨为引，以山为骨。<br>一息之间，云海、仙鹤与朱砂次第入画。</p>
+        <a class="cta" href="#chapters">入画 · 探索 <span aria-hidden="true">↓</span></a>
+      </div>
+      <p class="hero-scroll-hint" aria-hidden="true"><span>向下</span></p>
+    </section>
+
+    <!-- 场景转场序列：5 个场景，文案可替换 -->
+    <section class="scenes" id="scenes" aria-labelledby="scenes-title" aria-roledescription="轮播">
+      <h2 id="scenes-title" class="sr-only">国风场景转场</h2>
+      <div class="scene-stage" data-stage>
+        <article class="scene scene--ink is-active" data-scene aria-label="场景 1：水墨初开">
+          <div class="scene-art" aria-hidden="true">
+            <img src="assets/media/ink.svg" alt="" width="800" height="600">
+          </div>
+          <div class="scene-caption">
+            <p class="scene-count">壹 / 伍</p>
+            <h3>水墨初开</h3>
+            <p>一滴墨落入宣纸，万象自留白处生长。</p>
+          </div>
+        </article>
+
+        <article class="scene scene--mountain" data-scene aria-label="场景 2：山峦浮现">
+          <div class="scene-art" aria-hidden="true">
+            <img src="assets/media/mountains.svg" alt="" width="1200" height="600">
+          </div>
+          <div class="scene-caption">
+            <p class="scene-count">贰 / 伍</p>
+            <h3>山峦浮现</h3>
+            <p>远岫破云，青黛色的轮廓在雾中缓缓成形。</p>
+          </div>
+        </article>
+
+        <article class="scene scene--cloud" data-scene aria-label="场景 3：云海流动">
+          <div class="scene-art" aria-hidden="true">
+            <img src="assets/media/clouds.svg" alt="" width="1200" height="600">
+          </div>
+          <div class="scene-caption">
+            <p class="scene-count">叁 / 伍</p>
+            <h3>云海流动</h3>
+            <p>千叠祥云舒卷，风从画外吹来。</p>
+          </div>
+        </article>
+
+        <article class="scene scene--crane" data-scene aria-label="场景 4：仙鹤掠过">
+          <div class="scene-art" aria-hidden="true">
+            <img src="assets/media/crane.svg" alt="" width="800" height="600">
+          </div>
+          <div class="scene-caption">
+            <p class="scene-count">肆 / 伍</p>
+            <h3>仙鹤掠过</h3>
+            <p>朱顶白羽划过长空，留下一线清越的回响。</p>
+          </div>
+        </article>
+
+        <article class="scene scene--seal" data-scene aria-label="场景 5：朱砂印章">
+          <div class="scene-art" aria-hidden="true">
+            <img class="seal-mark" src="assets/media/seal.svg" alt="" width="400" height="400">
+          </div>
+          <div class="scene-caption">
+            <p class="scene-count">伍 / 伍</p>
+            <h3>朱砂印章</h3>
+            <p>一印落下，山河入卷，故事至此成章。</p>
+          </div>
+        </article>
+
+        <div class="ink-overlay ink-overlay--a" aria-hidden="true"></div>
+        <div class="ink-overlay ink-overlay--b" aria-hidden="true"></div>
+        <div class="particle-layer" aria-hidden="true" data-particles></div>
+      </div>
+
+      <div class="scene-controls" role="group" aria-label="场景播放控制">
+        <button type="button" data-control="prev">
+          <span class="control-icon" aria-hidden="true">←</span>
+          <span class="control-label">上一个</span>
+        </button>
+        <button type="button" data-control="toggle" aria-pressed="false" data-toggle>
+          <span class="control-icon control-icon--toggle" data-toggle-icon aria-hidden="true"></span>
+          <span class="control-label" data-toggle-label>暂停</span>
+        </button>
+        <button type="button" data-control="next">
+          <span class="control-icon" aria-hidden="true">→</span>
+          <span class="control-label">下一个</span>
+        </button>
+      </div>
+
+      <div class="scene-dots" aria-hidden="true" data-dots>
+        <span class="is-active"></span><span></span><span></span><span></span><span></span>
+      </div>
+      <p class="sr-only" aria-live="polite" data-status></p>
+    </section>
+
+    <!-- 章节叙事区：文案可替换 -->
+    <section class="chapters" id="chapters" aria-labelledby="chapters-title">
+      <div class="chapters-head reveal">
+        <p class="eyebrow">起承转合</p>
+        <h2 id="chapters-title">一卷三段，山高水长</h2>
+        <p class="chapters-lead">从一笔墨色到万里云山，让画面替文字说话。</p>
+      </div>
+      <div class="chapter-grid">
+        <article class="chapter reveal">
+          <p class="chapter-index">壹 · 起</p>
+          <h3>墨 · 初醒</h3>
+          <p>墨色在纸面晕开，留白不是空无，而是万物尚未落名的那一刻。</p>
+        </article>
+        <article class="chapter reveal">
+          <p class="chapter-index">贰 · 承</p>
+          <h3>山 · 入画</h3>
+          <p>远山层层推近，青黛与米白交错，静默里自有千钧之势。</p>
+        </article>
+        <article class="chapter reveal">
+          <p class="chapter-index">叁 · 转</p>
+          <h3>云 · 无涯</h3>
+          <p>云海漫过山脊，边界消融；下一次转场，正从这一帧开始。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="finale" aria-labelledby="finale-title">
+      <div class="finale-inner reveal">
+        <p class="eyebrow">卷尾</p>
+        <h2 id="finale-title">山河为卷，落款由你</h2>
+        <p>这里留出一方空白，等待你的故事、你的接口、你的下一次落笔。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 墨起山海 · 以原生 HTML / CSS / JS 绘制</p>
+    <a class="back-to-top" href="#top">回到顶部 <span aria-hidden="true">↑</span></a>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="cloudFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f5f0e6" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#f5f0e6" stop-opacity=".85"/>
+      <stop offset="75%" stop-color="#f5f0e6" stop-opacity=".6"/>
+      <stop offset="100%" stop-color="#f5f0e6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke="url(#cloudFade)" stroke-width="9" stroke-linecap="round">
+    <path d="M-40 206c88-64 158-62 206 6 34 48 94 48 130-4 34-49 96-50 132-2 32 43 86 45 128-2 30-34 72-42 118-22"/>
+    <path d="M-60 300c118-76 212-70 276 16 42 56 110 58 158 2 40-47 104-46 146 4 46 54 122 52 172-8 36-42 88-50 148-24"/>
+    <path d="M-20 408c96-58 176-52 236 14 40 44 96 44 138-4 38-44 96-43 136 4 40 48 106 46 152-6 32-36 76-44 122-24"/>
+  </g>
+  <g fill="none" stroke="#b23a2e" stroke-opacity=".55" stroke-width="4" stroke-linecap="round">
+    <path d="M298 202c34-22 72-21 104 2"/>
+    <path d="M690 398c40-26 84-24 118 4"/>
+  </g>
+  <circle cx="184" cy="352" r="5" fill="#e8877a" opacity=".7"/>
+  <circle cx="1020" cy="244" r="4" fill="#e8877a" opacity=".6"/>
+</svg>

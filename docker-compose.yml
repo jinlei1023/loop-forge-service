@@ -1,0 +1,11 @@
+services:
+  web:
+    image: nginx:1.27-alpine
+    ports:
+      - "${HTTP_PORT:-8080}:80"
+    environment:
+      API_UPSTREAM: "${API_UPSTREAM:-http://127.0.0.1:8081}"
+    volumes:
+      - ./site:/usr/share/nginx/html:ro
+      - ./nginx/default.conf.template:/etc/nginx/templates/default.conf.template:ro
+    restart: unless-stopped
